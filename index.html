@@ -30,6 +30,18 @@
       .wa-float__btn svg{width:30px;height:30px;fill:#fff}
       @media (min-width:768px){.wa-float{right:24px;bottom:24px}}
     </style>
+    <!-- Meta Pixel -->
+    <script>
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '2029938521744585');
+      fbq('track', 'PageView');
+      fbq('track', 'ViewContent', {content_name: 'Kelambu Kotak Modern Jumbo 200x200', content_type: 'product', value: 149000, currency: 'IDR'});
+      document.addEventListener('click', function (ev) {
+        var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me"]') : null;
+        if (a && window.fbq) fbq('track', 'Contact');
+      });
+    </script>
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2029938521744585&ev=PageView&noscript=1" alt="" /></noscript>
   </head>
   <body class="bg-[#FAF8F5] text-[#231F20] antialiased selection:bg-[#8E3A69]/15 selection:text-[#231F20]">
     <div id="root"></div>
