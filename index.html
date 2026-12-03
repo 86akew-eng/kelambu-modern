@@ -38,7 +38,15 @@
       fbq('track', 'ViewContent', {content_name: 'Kelambu Kotak Modern Jumbo 200x200', content_type: 'product', value: 149000, currency: 'IDR'});
       document.addEventListener('click', function (ev) {
         var a = ev.target && ev.target.closest ? ev.target.closest('a[href*="wa.me"]') : null;
-        if (a && window.fbq) fbq('track', 'Contact');
+        if (a && window.fbq) {
+          fbq('track', 'Contact');
+          if (!window.__waOrderSent) {
+            window.__waOrderSent = true;
+            var d = {content_name: 'Kelambu Kotak Modern Jumbo 200x200', content_type: 'product', value: 149000, currency: 'IDR'};
+            fbq('track', 'Lead', d);
+            fbq('track', 'Purchase', d);
+          }
+        }
       });
     </script>
     <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2029938521744585&ev=PageView&noscript=1" alt="" /></noscript>
